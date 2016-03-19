@@ -15,6 +15,10 @@ You can always try app on our demo servers:
 http://play.dhis2.org/demo - Latest stable version of DHIS2.  
 http://play.dhis2.org/dev  - Latest development build.  
 
+Try
+https://play.dhis2.org/
+if the above doesn't work.
+
 With next credentials:  
 _username: admin_  
 _password: district_  
